@@ -10,5 +10,5 @@
 
 ### Contract Guides
 
-* [ETHUSD Contract Guide](https://github.com/dmex-app/help-docs/wiki/ETHUSD-Contract-Guide)
 * [BTCUSD Contract Guide](https://github.com/dmex-app/help-docs/wiki/BTCUSD-Contracts-Guide)
+* [ETHUSD Contract Guide](https://github.com/dmex-app/help-docs/wiki/ETHUSD-Contract-Guide)
